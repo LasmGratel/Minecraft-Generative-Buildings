@@ -1,0 +1,49 @@
+# Local Python installations, virtual environments and caches
+/.venv/
+/venv/
+**/work/lib/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# The optional local item icon export can be recreated from the modpack.
+# Keep the shared work/materials/icon_rgb.json and work/registry/ inputs.
+/icon-exports-x32/
+
+# Export and verification intermediates. Some work/ folders also contain
+# source files and hand-authored points.json, so keep those directories visible.
+**/work/grid.npy
+**/work/palette.json
+**/work/clear.json
+**/work/signs.json
+**/work/materials.json
+**/work/report.json
+**/work/verification.json
+**/work/walk_report.json
+**/work/routes.json
+/Acropolis-of-Athens/build/work/points.json
+/Hangar/build/work/points.json
+**/预览/**
+# Local render studies. Finished previews, reference images in project
+# directories, the NBT files and the earlier output/ tree remain visible.
+**/work/*.jpg
+**/work/*.png
+/Wolfsburg-Kanalwerk/work/materials/*.png
+/Wolfsburg-Kanalwerk/work/assembly/*.png
+/Hangar/build/work/east_test/
+/Hangar/build/work/westtest/
+
+# Local settings and operating system files
+.env
+.env.local
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
